@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Hold on the Light</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Game HUD -->
+
+    <div id="hud">
+        <h1>A HOLD ON THE LIGHT</h1>
+
+        <p id="chapter">
+            CHAPTER 01 — THE BEDROOM
+        </p>
+
+        <div id="counter">
+            CLUES FOUND: 0 / 6
+        </div>
+
+        <div id="objective">
+            OBJECTIVE: Check the clock.
+        </div>
+    </div>
+
+    <!-- Screen Effects -->
+
+    <div id="wake"></div>
+    <div id="transition"></div>
+
+    <!-- Interaction UI -->
+
+    <div id="crosshair">+</div>
+    <div id="prompt"></div>
+    <div id="notice"></div>
+
+    <!-- Mika's Dialogue -->
+
+    <div id="dialogue">
+        <div class="speaker">MIKA</div>
+        <div class="speech" id="speech"></div>
+    </div>
+
+    <!-- Clue Examination -->
+
+    <div id="examine">
+        <div class="examine-card">
+
+            <div class="examine-label">
+                OBJECT EXAMINATION
+            </div>
+
+            <h2 id="examine-title"></h2>
+
+            <img
+                id="examine-image"
+                alt="Faded family photograph"
+            >
+
+            <p id="examine-text"></p>
+
+            <button id="close-examine" type="button">
+                CLOSE
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Main Menu -->
+
+    <div id="menu">
+        <div class="panel">
+
+            <h1>
+                A HOLD<br>
+                ON THE LIGHT
+            </h1>
+
+            <div class="subtitle">
+                CHAPTER ONE
+            </div>
+
+            <button id="start" type="button">
+                BEGIN
+            </button>
+
+            <div class="controls">
+
+                <div class="controls-heading">
+                    CONTROLS
+                </div>
+
+                <div class="controls-grid">
+
+                    <div>
+                        <span>WASD</span> — Move
+                    </div>
+
+                    <div>
+                        <span>MOUSE</span> — Look
+                    </div>
+
+                    <div>
+                        <span>SHIFT</span> — Run
+                    </div>
+
+                    <div>
+                        <span>E</span> — Examine
+                    </div>
+
+                    <div>
+                        <span>ESC</span> — Pause
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Chapter Ending -->
+
+    <div id="ending">
+        <div class="panel">
+
+            <p>CHAPTER 01 COMPLETE</p>
+
+            <h1>TO BE CONTINUED</h1>
+
+            <p>
+                Some doors are better left unopened.
+            </p>
+
+            <button
+                type="button"
+                onclick="location.reload()"
+            >
+                PLAY AGAIN
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Game JavaScript -->
+
+    <script
+        type="module"
+        src="script.js"
+    ></script>
+
+</body>
+</html>
